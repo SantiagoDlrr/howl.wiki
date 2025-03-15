@@ -1,4 +1,4 @@
-# Wiki: Prototipo Funcional de HowlX
+# Prototipo Funcional de **HowlX**
 
 ## Generación del Transcript
 
