@@ -64,5 +64,5 @@ En este prototipo, aplicamos la inteligencia artificial de las siguientes manera
 ![p3](https://github.com/user-attachments/assets/04259750-5493-4d16-9dca-d82618e667d1)
 
 
-## Main Repo:
+## Prototipo Repo:
 - https://github.com/jadrianlg16/SER_web_prototype
